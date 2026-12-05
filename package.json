@@ -1,0 +1,9 @@
+{
+  "name": "mcpespam",
+  "version": "1.0.0",
+  "description": "mcpespamfor2b2tpe",
+  "main": "main.js",
+  "dependencies": {
+    "bedrock-protocol": "x"
+  }
+}
